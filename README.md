@@ -6,6 +6,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/swastigupta15/DSA/tree/main/0015-3sum/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/swastigupta15/DSA/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/swastigupta15/DSA/tree/main/1508-range-sum-of-sorted-subarray-sums/) | Medium |
 | [2587-rearrange-array-to-maximize-prefix-score](https://github.com/swastigupta15/DSA/tree/main/2587-rearrange-array-to-maximize-prefix-score/) | Medium |
@@ -16,6 +17,7 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/swastigupta15/DSA/tree/main/0015-3sum/) | Medium |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/swastigupta15/DSA/tree/main/1508-range-sum-of-sorted-subarray-sums/) | Medium |
 | [2587-rearrange-array-to-maximize-prefix-score](https://github.com/swastigupta15/DSA/tree/main/2587-rearrange-array-to-maximize-prefix-score/) | Medium |
 ## Prefix Sum
@@ -26,6 +28,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/swastigupta15/DSA/tree/main/0015-3sum/) | Medium |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/swastigupta15/DSA/tree/main/1508-range-sum-of-sorted-subarray-sums/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
